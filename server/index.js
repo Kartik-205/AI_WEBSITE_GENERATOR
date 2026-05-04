@@ -60,7 +60,7 @@ const app = express();
 // CORS sabse pehle
 app.use(
   cors({
-    origin: ["http://localhost:5173"],
+    origin: "https://ai-website-generator-1-d163.onrender.com",
     credentials: true,
   }),
 );
